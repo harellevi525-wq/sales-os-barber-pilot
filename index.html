@@ -2,220 +2,126 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#17283b">
-<meta name="description" content="SALES OS Barber Edition — סביבת פיילוט לניהול מספרה">
-<link rel="manifest" href="./manifest.webmanifest">
-<link rel="icon" href="./icons/icon-192.png" type="image/png">
-<link rel="apple-touch-icon" href="./icons/icon-192.png">
-<title>SALES OS | Barber Edition</title>
+<meta name="theme-color" content="#101c2b"><meta name="description" content="SALES OS Barber Edition — סביבת פיילוט חכמה לניהול מספרה">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/icon-192.png"><link rel="apple-touch-icon" href="./icons/icon-192.png">
+<title>SALES OS | Barber Studio</title>
 <style>
-:root{--bg:#f4f5f7;--panel:#fff;--ink:#18202b;--muted:#6b7280;--line:#e5e7eb;--accent:#253b53;--soft:#eaf0f5;--green:#16845b;--red:#c44747;--amber:#a66a12}
+:root{--bg:#f4f6f8;--paper:#fff;--ink:#172435;--muted:#718093;--line:#e5eaf0;--navy:#101c2b;--navy2:#1b2d42;--gold:#c89b55;--goldsoft:#fbf3e7;--green:#168365;--red:#c65353;--shadow:0 12px 34px #15253a0d}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,"Noto Sans Hebrew",sans-serif}
-header{background:#17283b;color:white;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.brand{font-size:20px;font-weight:800;letter-spacing:.3px}.brand small{display:block;font-size:11px;font-weight:400;color:#c6d1dc;margin-top:4px}
-.topnote{font-size:12px;color:#d7e0e9}
-nav{display:flex;gap:8px;flex-wrap:wrap;padding:14px 20px;background:#fff;border-bottom:1px solid var(--line)}
-nav button,.btn{border:0;border-radius:10px;padding:10px 14px;background:var(--soft);color:var(--ink);font-weight:700;cursor:pointer}
-nav button.active,.btn.primary{background:var(--accent);color:white}.btn.danger{background:#fae8e8;color:#a72e2e}.btn.small{padding:7px 10px;font-size:12px}
-main{max-width:1180px;margin:22px auto;padding:0 16px}.view{display:none}.view.active{display:block}
-h1{font-size:24px;margin:0 0 6px}h2{font-size:17px;margin:0 0 12px}.sub{color:var(--muted);font-size:13px;margin-bottom:18px}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:16px;box-shadow:0 2px 8px #18202b08}
-.metric{font-size:26px;font-weight:800;margin-top:8px}.label{color:var(--muted);font-size:12px}
-.two{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}
-.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}
-.row:last-child{border:0}.muted{color:var(--muted);font-size:12px}.pill{font-size:11px;padding:4px 8px;border-radius:30px;background:#e9f5ef;color:var(--green);white-space:nowrap}.pill.wait{background:#fff3df;color:var(--amber)}.pill.cancel{background:#fae8e8;color:var(--red)}
-.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0}
-input,select,textarea{font:inherit;border:1px solid #d8dde4;border-radius:9px;padding:10px;background:white;min-width:0}
-input,select{max-width:100%}textarea{width:100%;min-height:70px}
-label{display:block;font-size:12px;color:var(--muted);margin:9px 0 5px}
-.formgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
-table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:right;padding:11px 8px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:11px}
-.actions{display:flex;gap:6px;flex-wrap:wrap}
-.notice{background:#fff8e8;border:1px solid #f0dfb7;color:#77551c;padding:12px;border-radius:12px;font-size:12px;line-height:1.6;margin-bottom:14px}
-.empty{color:var(--muted);padding:18px;text-align:center}
-footer{max-width:1180px;margin:18px auto;padding:0 16px 25px;color:var(--muted);font-size:11px}
-@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}header{align-items:flex-start}main{margin-top:15px}table{font-size:12px}th,td{padding:9px 5px}}
-</style>
-</head>
+header{background:linear-gradient(115deg,#101c2b,#21374d);color:#fff;padding:20px clamp(16px,4vw,48px);display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{font-size:21px;font-weight:900;letter-spacing:1.3px}.brand small{display:block;color:#b9c5d1;font-size:11px;font-weight:500;letter-spacing:0;margin-top:5px}.headright{display:flex;align-items:center;gap:12px}.avatar{width:42px;height:42px;border-radius:14px;background:#c89b55;color:#172435;display:grid;place-items:center;font-weight:900}
+.install{display:none;background:#fff;color:#142235;border:0;border-radius:11px;padding:10px 13px;font-weight:800;cursor:pointer}
+.layout{display:grid;grid-template-columns:220px minmax(0,1fr);max-width:1500px;margin:auto;min-height:calc(100vh - 82px)}
+aside{background:#fff;border-left:1px solid var(--line);padding:22px 14px}
+.aside-title{font-size:10px;color:#9aa5b2;font-weight:800;letter-spacing:1.4px;padding:0 12px 12px}
+nav{display:grid;gap:6px}nav button{display:flex;align-items:center;gap:11px;text-align:right;width:100%;border:0;background:transparent;padding:12px;border-radius:12px;color:#536274;font-size:13px;font-weight:700;cursor:pointer}nav button .ico{width:25px;height:25px;display:grid;place-items:center;border-radius:8px;background:#f0f3f6;color:#516174}nav button.active{background:#13243a;color:#fff}nav button.active .ico{background:#c89b55;color:#13243a}
+.aside-note{margin:28px 5px 0;padding:13px;border-radius:13px;background:#f8f4ed;color:#80643e;font-size:11px;line-height:1.7}
+main{padding:28px clamp(14px,3vw,38px) 50px;min-width:0}.view{display:none}.view.active{display:block}
+.eyebrow{font-size:11px;color:#a27a3e;font-weight:800;letter-spacing:1.4px;margin-bottom:7px}h1{font-size:clamp(23px,3vw,31px);margin:0 0 7px;letter-spacing:-.5px}h2{font-size:16px;margin:0 0 14px}.sub{color:var(--muted);font-size:13px;line-height:1.6;margin-bottom:22px}
+.hero{background:linear-gradient(120deg,#172b42,#2a4055);border-radius:20px;padding:24px 26px;color:white;display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:18px;box-shadow:var(--shadow)}.hero h2{font-size:21px;margin:0 0 7px}.hero p{color:#d0d9e2;font-size:12px;margin:0;line-height:1.6}.hero-mark{font-size:38px;color:#d3aa6d;opacity:.9}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-bottom:17px}.metric{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:17px;box-shadow:var(--shadow)}.metric-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:11px}.metric-icon{width:30px;height:30px;border-radius:10px;background:#f8f1e7;color:#a47b42;display:grid;place-items:center;font-weight:900}.metric strong{display:block;font-size:27px;margin-top:11px}.metric small{color:var(--muted);font-size:10px}
+.two{display:grid;grid-template-columns:1.25fr .75fr;gap:15px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:19px;box-shadow:var(--shadow);margin-bottom:15px}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:13px}.panel-head h2{margin:0}
+.btn{border:0;border-radius:10px;padding:10px 14px;background:#edf1f5;color:#27394d;font-weight:800;font-size:12px;cursor:pointer}.btn.primary{background:#15283e;color:#fff}.btn.gold{background:#c89b55;color:#15283e}.btn.soft{background:#fbf3e7;color:#89632e}.btn.danger{background:#faeaea;color:#a83d3d}.btn.small{padding:7px 10px;font-size:11px}
+.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0}.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}.muted{color:var(--muted);font-size:11px}.pill{font-size:10px;padding:5px 9px;border-radius:30px;background:#e8f5ef;color:#177958;white-space:nowrap}.pill.wait{background:#fff4e2;color:#9a681e}.pill.cancel{background:#faeaea;color:#b14444}
+label{display:block;font-size:11px;color:#637286;font-weight:700;margin:10px 0 6px}input,select,textarea{font:inherit;border:1px solid #dce3ea;border-radius:10px;padding:11px;background:#fff;min-width:0;width:100%;color:var(--ink);outline:none}input:focus,select:focus,textarea:focus{border-color:#bd9254;box-shadow:0 0 0 3px #c89b551a}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}.formgrid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:right;padding:12px 9px;border-bottom:1px solid var(--line);vertical-align:middle}th{color:#8a97a5;font-size:10px;font-weight:800}td{line-height:1.5}.actions{display:flex;gap:5px;flex-wrap:wrap}.notice{background:#fff8eb;border:1px solid #f1dfbd;color:#785b2d;padding:12px 14px;border-radius:12px;font-size:11px;line-height:1.7;margin-bottom:15px}.empty{color:var(--muted);padding:24px;text-align:center;font-size:12px}
+.price{font-weight:900;color:#9a7139}.section-tag{font-size:10px;color:#a27a3e;font-weight:800}.service-card{border:1px solid var(--line);border-radius:13px;padding:13px;display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 0}
+footer{max-width:1500px;margin:auto;padding:0 30px 25px;color:#8a96a4;font-size:10px}
+@media(max-width:850px){.layout{grid-template-columns:1fr}aside{padding:8px 10px;border-left:0;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5} .aside-title,.aside-note{display:none}nav{display:flex;overflow-x:auto;gap:5px}nav button{white-space:nowrap;width:auto;padding:9px 11px;font-size:11px}nav button .ico{display:none}main{padding-top:19px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}
+@media(max-width:520px){header{padding:15px}.brand{font-size:18px}.topnote{font-size:10px}.hero{padding:18px}.hero-mark{display:none}.formgrid,.formgrid.three{grid-template-columns:1fr}.panel{padding:14px}table{font-size:11px}th,td{padding:9px 5px}.hide-mobile{display:none}}
+</style></head>
 <body>
-<header><div class="brand">SALES OS <small>BARBER EDITION · סביבת פיילוט למספרה</small></div><div class="topnote">אב־טיפוס · נתוני הדגמה בלבד<br><button id="installApp" class="btn small" style="margin-top:8px;display:none">הוספה למסך הבית</button></div></header>
-<nav>
-<button class="active" data-view="home">סקירה</button><button data-view="calendar">יומן תורים</button><button data-view="customers">לקוחות</button><button data-view="inventory">מלאי</button><button data-view="settings">הקמת העסק והגדרות</button>
-</nav>
+<header><div class="brand">SALES OS <small>BARBER STUDIO · ניהול חכם למספרה</small></div><div class="headright"><button id="installApp" class="install">＋ הוספה למסך הבית</button><div class="topnote">סביבת פיילוט · גרסה 2.0</div><div class="avatar">B</div></div></header>
+<div class="layout">
+<aside><div class="aside-title">WORKSPACE</div><nav>
+<button class="active" data-view="home"><span class="ico">⌂</span>סקירה כללית</button>
+<button data-view="calendar"><span class="ico">▦</span>יומן תורים</button>
+<button data-view="customers"><span class="ico">♙</span>לקוחות</button>
+<button data-view="services"><span class="ico">✦</span>שירותים ומחירון</button>
+<button data-view="inventory"><span class="ico">▤</span>מלאי מוצרים</button>
+<button data-view="settings"><span class="ico">⚙</span>הגדרות העסק</button>
+</nav><div class="aside-note"><b>טיפ קטן</b><br>הגדירו קודם את שעות הפעילות, השירותים והמחירים. לאחר מכן תוכלו להוסיף תורי בדיקה ולנסות את הודעות התזכורת.</div></aside>
 <main>
 <section id="home" class="view active">
-<h1>שלום, ברוך הבא</h1><div class="sub">תמונת מצב פשוטה של יום העבודה במספרה.</div>
-<div class="notice"><b>חשוב:</b> זהו אב־טיפוס שנשמר בדפדפן ובמכשיר הנוכחי בלבד. הוא אינו מסונכרן בין הטלפון של הספר לטלפון של אשתו, ואין להשתמש בו עדיין לניהול תורים אמיתיים או לשמירת פרטים אישיים של לקוחות.</div>
+<div class="eyebrow">DASHBOARD / OVERVIEW</div><h1>המספרה שלך, במבט אחד.</h1><div class="sub">ניהול יום העבודה, הלקוחות והשירותים — במקום אחד.</div>
+<div class="hero"><div><div class="section-tag" style="color:#e0bd8d">BARBER BUSINESS HUB</div><h2 id="welcomeTitle">הגיע הזמן ליום עבודה מסודר.</h2><p>כל התורים, השירותים והפעולות החשובות נמצאים כאן.<br>התחילו בהגדרת העסק והתאימו אותו בדיוק לאופן שבו אתם עובדים.</p><div class="toolbar"><button class="btn gold" onclick="showView('calendar')">＋ קביעת תור חדש</button><button class="btn" onclick="showView('settings')">הגדרות העסק</button></div></div><div class="hero-mark">✦</div></div>
 <div class="grid">
-<div class="card"><div class="label">תורים להיום</div><div class="metric" id="mToday">0</div></div>
-<div class="card"><div class="label">תורים שאושרו</div><div class="metric" id="mConfirmed">0</div></div>
-<div class="card"><div class="label">לקוחות במערכת</div><div class="metric" id="mCustomers">0</div></div>
-<div class="card"><div class="label">מוצרים במלאי נמוך</div><div class="metric" id="mLow">0</div></div>
+<div class="metric"><div class="metric-top">תורים להיום <span class="metric-icon">▦</span></div><strong id="mToday">0</strong><small>תורים פעילים ביומן</small></div>
+<div class="metric"><div class="metric-top">הכנסה צפויה היום <span class="metric-icon">₪</span></div><strong id="mRevenue">₪0</strong><small>לפי מחיר השירותים בתורים</small></div>
+<div class="metric"><div class="metric-top">לקוחות <span class="metric-icon">♙</span></div><strong id="mCustomers">0</strong><small>רשומות לקוחות במכשיר</small></div>
+<div class="metric"><div class="metric-top">מוצרים במלאי נמוך <span class="metric-icon">▤</span></div><strong id="mLow">0</strong><small>דורשים בדיקה</small></div>
 </div>
-<div class="two">
-<div class="card"><h2>התורים הקרובים</h2><div id="upcoming"></div><button class="btn primary" onclick="showView('calendar')">פתיחת היומן</button></div>
-<div class="card"><h2>התראות מלאי</h2><div id="lowStock"></div><button class="btn" onclick="showView('inventory')">ניהול מלאי</button></div>
-</div></section>
-
-<section id="calendar" class="view">
-<h1>יומן תורים</h1><div class="sub">כל שיחה או הודעת WhatsApp הופכת לתור אחד ביומן המרכזי.</div>
-<div class="card">
-<h2>הוספת תור</h2>
-<div class="formgrid">
-<div><label>שם הלקוח</label><input id="aName" placeholder="לדוגמה: דני כהן"></div>
-<div><label>טלפון</label><input id="aPhone" placeholder="מספר טלפון"></div>
-<div><label>תאריך</label><input id="aDate" type="date"></div>
-<div><label>שעה</label><input id="aTime" type="time"></div>
-<div><label>סוג שירות</label><select id="aService"></select></div>
-<div><label>משך משוער</label><select id="aDuration"><option value="30">30 דקות</option><option value="45">45 דקות</option><option value="60">60 דקות</option></select></div>
-</div>
-<label>הערה (לא חובה)</label><input id="aNote" style="width:100%" placeholder="הערה קצרה לתור">
-<div class="toolbar"><button class="btn primary" onclick="addAppointment()">שמירת תור</button><span class="muted" id="addMsg"></span></div>
-</div>
-<div class="card" style="margin-top:14px"><div class="toolbar"><h2 style="margin:0">כל התורים</h2><input id="filterDate" type="date" onchange="renderAppointments()"><button class="btn small" onclick="document.getElementById('filterDate').value='';renderAppointments()">הצג הכול</button></div><div id="appointments"></div></div>
+<div class="two"><div class="panel"><div class="panel-head"><h2>התורים הקרובים</h2><button class="btn small" onclick="showView('calendar')">לכל היומן ←</button></div><div id="upcoming"></div></div><div class="panel"><div class="panel-head"><h2>תשומת לב</h2><span class="section-tag">LIVE CHECK</span></div><div id="lowStock"></div><div class="row"><span>שירותים במחירון</span><b id="serviceCount">0</b></div><div class="row"><span>מחירון מוגדר</span><b id="priceStatus">—</b></div></div></div>
+<div class="notice"><b>מצב פיילוט:</b> הנתונים נשמרים בדפדפן ובמכשיר הנוכחי בלבד. אין סנכרון בין שני טלפונים ואין להשתמש עדיין בפרטי לקוחות אמיתיים. הודעות WhatsApp נפתחות מוכנות לשליחה — הן אינן נשלחות אוטומטית.</div>
 </section>
-
-<section id="customers" class="view">
-<h1>לקוחות</h1><div class="sub">רשימת לקוחות בסיסית והיסטוריית תורים עתידית. לא שומרים מידע רגיש.</div>
-<div class="card"><div class="toolbar"><input id="customerSearch" placeholder="חיפוש לפי שם או טלפון" oninput="renderCustomers()" style="flex:1"><button class="btn" onclick="showCustomerForm()">הוספת לקוח</button></div><div id="customerForm" style="display:none">
-<div class="formgrid"><div><label>שם</label><input id="cName"></div><div><label>טלפון</label><input id="cPhone"></div></div><div class="toolbar"><button class="btn primary" onclick="saveCustomer()">שמירה</button><button class="btn" onclick="hideCustomerForm()">ביטול</button></div></div><div id="customersList"></div></div>
-</section>
-
-<section id="inventory" class="view">
-<h1>מלאי מוצרים</h1><div class="sub">מעקב פשוט אחרי מוצרים מתכלים וחומרי עבודה.</div>
-<div class="card"><h2>הוספת מוצר</h2><div class="formgrid"><div><label>שם מוצר</label><input id="pName" placeholder="למשל: ווקס"></div><div><label>כמות נוכחית</label><input id="pQty" type="number" min="0" value="1"></div><div><label>התראת חוסר מתחת ל־</label><input id="pMin" type="number" min="0" value="2"></div><div><label>יחידת מידה</label><select id="pUnit"><option>יחידות</option><option>בקבוקים</option><option>קופסאות</option></select></div></div><div class="toolbar"><button class="btn primary" onclick="addProduct()">הוספת מוצר</button></div></div>
-<div class="card" style="margin-top:14px"><h2>רשימת מלאי</h2><div id="products"></div></div>
-</section>
-
-<section id="settings" class="view">
-<h1>הקמת העסק והגדרות</h1><div class="sub">בעל העסק מגדיר את שעות הפעילות והשירותים בעצמו, ויכול לשנות אותם בכל עת.</div>
-<div class="card">
-<h2>1. שעות פעילות שבועיות</h2>
-<p class="muted">סמן באילו ימים עובדים והגדר לכל יום שעות משלו. אפשר לשנות יום מסוים בלי לשנות את שאר השבוע.</p>
-<div id="openingHoursEditor"></div>
-<div class="toolbar"><button class="btn primary" onclick="saveOpeningHours()">שמירת שעות הפעילות</button><span class="muted" id="hoursMsg"></span></div>
-</div>
-<div class="card" style="margin-top:14px">
-<h2>2. השירותים ומשך כל שירות</h2>
-<p class="muted">אפשר להוסיף שירותים, לשנות שם או משך, ולהסיר שירות שכבר לא מציעים.</p>
-<div class="formgrid">
-<div><label>שם השירות</label><input id="newServiceName" placeholder="למשל: תספורת + זקן"></div>
-<div><label>משך השירות בדקות</label><input id="newServiceDuration" type="number" min="5" step="5" value="30"></div>
-</div>
-<div class="toolbar"><button class="btn primary" onclick="addService()">הוספת שירות</button></div>
-<div id="servicesEditor"></div>
-</div>
-<div class="card" style="margin-top:14px">
-<h2>3. פרטי העסק</h2>
-<label>שם העסק</label><input id="shopName" value="המספרה שלי" style="width:100%">
-<div class="toolbar"><button class="btn primary" onclick="saveSettings()">שמירת פרטי העסק</button><button class="btn danger" onclick="resetDemo()">איפוס נתוני הדגמה</button></div>
-</div>
-<div class="notice" style="margin-top:14px"><b>הערה:</b> השעות והשירותים נשמרים באב־טיפוס הזה בדפדפן הנוכחי בלבד. בגרסה המשותפת, אחיך ואשתו יראו את אותן הגדרות לאחר סנכרון. בהמשך נוסיף גם שעות חריגות לתאריך מסוים, חופשות והפסקות.</div>
-</section>
-</main>
-<footer>SALES OS Barber Edition V1 · אב־טיפוס מקומי בלבד · אין להזין פרטי לקוחות אמיתיים</footer>
+<section id="calendar" class="view"><div class="eyebrow">APPOINTMENTS</div><h1>יומן התורים</h1><div class="sub">הוסיפו תור, בחרו שירות והמחיר יחושב לפי המחירון.</div>
+<div class="panel"><h2>＋ קביעת תור</h2><div class="formgrid three">
+<div><label>שם הלקוח</label><input id="aName" placeholder="שם מלא"></div><div><label>טלפון WhatsApp</label><input id="aPhone" type="tel" placeholder="05X-XXXXXXX"></div><div><label>תאריך</label><input id="aDate" type="date"></div>
+<div><label>שעה</label><input id="aTime" type="time"></div><div><label>שירות</label><select id="aService" onchange="updateAppointmentPrice()"></select></div><div><label>משך בדקות</label><input id="aDuration" type="number" min="5" step="5" value="30"></div>
+</div><div class="formgrid"><div><label>מחיר לתור (₪)</label><input id="aPrice" type="number" min="0" step="1" value="0"></div><div><label>הערה פנימית</label><input id="aNote" placeholder="לא חובה"></div></div>
+<div class="toolbar"><button class="btn primary" onclick="addAppointment()">שמירת התור</button><span class="muted" id="addMsg"></span></div></div>
+<div class="panel"><div class="panel-head"><h2>כל התורים</h2><input id="filterDate" type="date" style="max-width:170px" onchange="renderAppointments()"></div><div class="toolbar"><button class="btn small" onclick="clearFilter()">הצג את כל התורים</button></div><div id="appointments"></div></div></section>
+<section id="customers" class="view"><div class="eyebrow">CUSTOMER BOOK</div><h1>לקוחות</h1><div class="sub">רשימה מסודרת של לקוחות והיסטוריית ביקורים בסיסית.</div><div class="panel"><div class="toolbar"><input id="customerSearch" placeholder="חיפוש לפי שם או טלפון" oninput="renderCustomers()" style="flex:1"><button class="btn primary" onclick="showCustomerForm()">＋ הוספת לקוח</button></div><div id="customerForm" style="display:none"><div class="formgrid"><div><label>שם</label><input id="cName"></div><div><label>טלפון</label><input id="cPhone"></div></div><div class="toolbar"><button class="btn primary" onclick="saveCustomer()">שמירה</button><button class="btn" onclick="hideCustomerForm()">ביטול</button></div></div><div id="customersList"></div></div></section>
+<section id="services" class="view"><div class="eyebrow">MENU & PRICING</div><h1>שירותים ומחירון</h1><div class="sub">בעל העסק מגדיר את השירותים, המחירים ומשך כל טיפול. אפשר לשנות בכל עת.</div>
+<div class="panel"><h2>הוספת שירות חדש</h2><div class="formgrid three"><div><label>שם השירות</label><input id="newServiceName" placeholder="למשל: תספורת ילדים"></div><div><label>משך בדקות</label><input id="newServiceDuration" type="number" min="5" step="5" value="30"></div><div><label>מחיר (₪)</label><input id="newServicePrice" type="number" min="0" step="1" placeholder="0"></div></div><div class="toolbar"><button class="btn gold" onclick="addService()">＋ הוספת שירות למחירון</button></div></div>
+<div class="panel"><div class="panel-head"><h2>המחירון שלך</h2><span class="section-tag">EDITABLE MENU</span></div><div id="servicesEditor"></div></div>
+<div class="notice">המחירים שמופיעים כברירת מחדל הם דוגמאות בלבד. יש לעדכן אותם למחירים האמיתיים לפני שימוש. הסרת שירות מהמחירון לא מוחקת תורים שכבר נקבעו.</div></section>
+<section id="inventory" class="view"><div class="eyebrow">STOCK CONTROL</div><h1>מלאי מוצרים</h1><div class="sub">מעקב בסיסי אחרי מוצרים שנמכרים או משמשים בעבודה.</div><div class="panel"><h2>הוספת מוצר</h2><div class="formgrid three"><div><label>שם מוצר</label><input id="pName" placeholder="למשל: ווקס"></div><div><label>כמות נוכחית</label><input id="pQty" type="number" min="0" value="1"></div><div><label>רף התראת חוסר</label><input id="pMin" type="number" min="0" value="2"></div></div><div class="toolbar"><button class="btn primary" onclick="addProduct()">הוספת מוצר</button></div></div><div class="panel"><h2>רשימת מלאי</h2><div id="products"></div></div></section>
+<section id="settings" class="view"><div class="eyebrow">BUSINESS SETUP</div><h1>הגדרות העסק</h1><div class="sub">התאימו את המערכת לאופן שבו המספרה עובדת. ההגדרות ניתנות לשינוי.</div>
+<div class="panel"><h2>פרטי העסק</h2><label>שם המספרה</label><input id="shopName" placeholder="שם העסק"><div class="toolbar"><button class="btn primary" onclick="saveShop()">שמירת שם העסק</button></div></div>
+<div class="panel"><h2>שעות פעילות שבועיות</h2><div id="openingHoursEditor"></div><div class="toolbar"><button class="btn primary" onclick="saveOpeningHours()">שמירת שעות פעילות</button><span class="muted" id="hoursMsg"></span></div></div>
+<div class="panel"><h2>הגדרות תזכורת WhatsApp</h2><p class="muted">בגרסת הפיילוט התזכורת נפתחת כהודעה מוכנה. יש ללחוץ שליחה בתוך WhatsApp.</p><label>נוסח הודעה</label><textarea id="reminderTemplate">שלום {שם}, תזכורת לתור שלך במספרה ביום {תאריך} בשעה {שעה}, עבור {שירות}. נתראה!</textarea><div class="toolbar"><button class="btn primary" onclick="saveReminder()">שמירת נוסח</button></div></div>
+<div class="notice">בגרסה הנוכחית כל הנתונים מקומיים לדפדפן. שעות, שירותים, מחירון ותורים אינם משותפים בין מכשירים. אין כאן עדיין משתמשים והרשאות, גיבוי מרכזי או שליחה אוטומטית.</div>
+<div class="toolbar"><button class="btn danger" onclick="resetDemo()">איפוס נתוני הפיילוט</button></div></section>
+</main></div><footer>SALES OS Barber Studio V2 · סביבת בדיקה בלבד · אין להזין פרטי לקוחות אמיתיים</footer>
 <script>
-// PWA: service worker is enabled only when served over HTTPS or localhost.
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
-}
-let deferredInstallPrompt = null;
-const installButton = document.getElementById('installApp');
-window.addEventListener('beforeinstallprompt', (event) => {
-  event.preventDefault(); deferredInstallPrompt = event; installButton.style.display = 'inline-block';
-});
-installButton.addEventListener('click', async () => {
-  if (!deferredInstallPrompt) return;
-  deferredInstallPrompt.prompt(); await deferredInstallPrompt.userChoice;
-  deferredInstallPrompt = null; installButton.style.display = 'none';
-});
-const KEY='salesos_barber_v1';
-const today=new Date().toISOString().slice(0,10);
-let state=JSON.parse(localStorage.getItem(KEY)||'null')||{
-appointments:[
-{id:1,name:'דוגמה — לקוח א׳',phone:'',date:today,time:'10:00',service:'תספורת',duration:30,status:'מאושר',note:''},
-{id:2,name:'דוגמה — לקוח ב׳',phone:'',date:today,time:'11:00',service:'תספורת + זקן',duration:45,status:'ממתין',note:''}
-],
-customers:[{name:'דוגמה — לקוח א׳',phone:''},{name:'דוגמה — לקוח ב׳',phone:''}],
-products:[{name:'ווקס',qty:2,min:2,unit:'יחידות'},{name:'שמפו',qty:5,min:2,unit:'בקבוקים'},{name:'אבקת נפח',qty:1,min:2,unit:'יחידות'}],
-openingHours:[
-{day:'ראשון',enabled:true,start:'09:00',end:'19:00'},
-{day:'שני',enabled:true,start:'09:00',end:'19:00'},
-{day:'שלישי',enabled:true,start:'09:00',end:'19:00'},
-{day:'רביעי',enabled:true,start:'09:00',end:'19:00'},
-{day:'חמישי',enabled:true,start:'09:00',end:'19:00'},
-{day:'שישי',enabled:true,start:'09:00',end:'14:00'},
-{day:'שבת',enabled:false,start:'09:00',end:'19:00'}],
-services:[{name:'תספורת',duration:30},{name:'תספורת + זקן',duration:45},{name:'סידור זקן',duration:20},{name:'אחר',duration:30}]
-};
+if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+let deferredInstallPrompt=null;const installButton=document.getElementById('installApp');
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstallPrompt=e;installButton.style.display='inline-block'});
+installButton.addEventListener('click',async()=>{if(!deferredInstallPrompt)return;deferredInstallPrompt.prompt();await deferredInstallPrompt.userChoice;deferredInstallPrompt=null;installButton.style.display='none'});
+const KEY='salesos_barber_v2',OLD='salesos_barber_v1',today=new Date().toISOString().slice(0,10);
+const defaults=()=>({shopName:'Barber Studio',reminderTemplate:'שלום {שם}, תזכורת לתור שלך במספרה ביום {תאריך} בשעה {שעה}, עבור {שירות}. נתראה!',
+appointments:[],customers:[],products:[{name:'ווקס',qty:2,min:2,unit:'יחידות'},{name:'שמפו',qty:5,min:2,unit:'בקבוקים'}],
+openingHours:['ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'].map((day,i)=>({day,enabled:i!==6,start:'09:00',end:i===5?'14:00':'19:00'})),
+services:[{name:'תספורת',duration:30,price:60},{name:'תספורת + זקן',duration:45,price:80},{name:'סידור זקן',duration:20,price:30}]});
+function loadState(){let s;try{s=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}if(s)return s;let old;try{old=JSON.parse(localStorage.getItem(OLD)||'null')}catch(e){}let d=defaults();if(old){d={...d,...old,services:(old.services||d.services).map(x=>({...x,price:Number(x.price)||0})),appointments:(old.appointments||[]).map(a=>({...a,price:Number(a.price)||0}))};}return d}
+let state=loadState();
 function save(){localStorage.setItem(KEY,JSON.stringify(state));renderAll()}
-function showView(id){document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x.dataset.view===id))}
+function showView(id){document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x.dataset.view===id));window.scrollTo({top:0,behavior:'smooth'})}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>showView(b.dataset.view));
-function addAppointment(){
- let name=aName.value.trim(),date=aDate.value,time=aTime.value,phone=aPhone.value.trim();
- if(!name||!date||!time){addMsg.textContent='יש למלא שם, תאריך ושעה.';return}
- let conflict=state.appointments.find(a=>a.date===date&&a.time===time&&a.status!=='בוטל');
- if(conflict){addMsg.textContent='כבר קיים תור בשעה הזאת. בחר שעה אחרת.';return}
- state.appointments.push({id:Date.now(),name,phone,date,time,service:aService.value,duration:+aDuration.value,status:'מאושר',note:aNote.value.trim()});
- if(phone&&!state.customers.some(c=>c.phone===phone))state.customers.push({name,phone});
- ['aName','aPhone','aDate','aTime','aNote'].forEach(id=>document.getElementById(id).value='');addMsg.textContent='התור נשמר בדפדפן הזה.';save()
-}
-function renderAppointments(){
- let f=filterDate.value,arr=state.appointments.filter(a=>!f||a.date===f).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
- appointments.innerHTML=arr.length?'<table><thead><tr><th>תאריך ושעה</th><th>לקוח</th><th>שירות</th><th>סטטוס</th><th>פעולות</th></tr></thead><tbody>'+arr.map(a=>`<tr><td>${a.date}<br>${a.time}</td><td>${esc(a.name)}<br><span class="muted">${esc(a.phone||'')}</span></td><td>${esc(a.service)}</td><td><span class="pill ${a.status==='בוטל'?'cancel':a.status==='ממתין'?'wait':''}">${a.status}</span></td><td><div class="actions"><button class="btn small" onclick="changeStatus(${a.id},'הושלם')">הושלם</button><button class="btn small" onclick="changeStatus(${a.id},'בוטל')">ביטול</button><button class="btn small" onclick="shareAppointment(${a.id})">WhatsApp</button></div></td></tr>`).join('')+'</tbody></table>':'<div class="empty">אין תורים להצגה.</div>'
-}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function money(n){return '₪'+Number(n||0).toLocaleString('he-IL')}
+function updateAppointmentPrice(){let s=state.services.find(x=>x.name===aService.value);if(s){aDuration.value=s.duration;aPrice.value=s.price}}
+function addAppointment(){let name=aName.value.trim(),date=aDate.value,time=aTime.value,phone=aPhone.value.trim();if(!name||!date||!time){addMsg.textContent='יש למלא שם, תאריך ושעה.';return}
+let duration=Number(aDuration.value)||30,start=timeToMin(time),end=start+duration;
+let conflict=state.appointments.find(a=>a.date===date&&a.status!=='בוטל'&&start<timeToMin(a.time)+(Number(a.duration)||30)&&end>timeToMin(a.time));
+if(conflict){addMsg.textContent='יש חפיפה עם תור קיים. בחרו שעה אחרת.';return}
+state.appointments.push({id:Date.now(),name,phone,date,time,service:aService.value,duration,price:Number(aPrice.value)||0,status:'מאושר',note:aNote.value.trim()});
+if(phone&&!state.customers.some(c=>c.phone===phone))state.customers.push({name,phone});
+['aName','aPhone','aDate','aTime','aNote'].forEach(id=>document.getElementById(id).value='');addMsg.textContent='התור נשמר במכשיר הזה בלבד.';save()}
+function timeToMin(t){let [h,m]=(t||'00:00').split(':').map(Number);return h*60+m}
+function clearFilter(){filterDate.value='';renderAppointments()}
+function renderAppointments(){let f=filterDate.value,arr=state.appointments.filter(a=>!f||a.date===f).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
+appointments.innerHTML=arr.length?'<div style="overflow:auto"><table><thead><tr><th>מועד</th><th>לקוח</th><th>שירות</th><th>מחיר</th><th>סטטוס</th><th>פעולות</th></tr></thead><tbody>'+arr.map(a=>`<tr><td><b>${esc(a.date)}</b><br>${esc(a.time)}</td><td><b>${esc(a.name)}</b><br><span class="muted">${esc(a.phone||'')}</span></td><td>${esc(a.service)}<br><span class="muted">${a.duration} דקות</span></td><td class="price">${money(a.price)}</td><td><span class="pill ${a.status==='בוטל'?'cancel':a.status==='ממתין'?'wait':''}">${esc(a.status)}</span></td><td><div class="actions"><button class="btn small" onclick="changeStatus(${a.id},'הושלם')">הושלם</button><button class="btn small danger" onclick="changeStatus(${a.id},'בוטל')">ביטול</button><button class="btn small soft" onclick="sendReminder(${a.id})">WhatsApp</button></div></td></tr>`).join('')+'</tbody></table></div>':'<div class="empty">אין תורים להצגה. אפשר להתחיל בקביעת תור חדש.</div>'}
 function changeStatus(id,status){let a=state.appointments.find(x=>x.id===id);if(a){a.status=status;save()}}
-function shareAppointment(id){let a=state.appointments.find(x=>x.id===id);let msg=`שלום ${a.name}, התור שלך נקבע ל-${a.date} בשעה ${a.time} (${a.service}).`;window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank')}
+function sendReminder(id){let a=state.appointments.find(x=>x.id===id);if(!a)return;if(!a.phone){alert('לא הוזן מספר טלפון ללקוח.');return}let msg=(state.reminderTemplate||'שלום {שם}, תזכורת לתור ביום {תאריך} בשעה {שעה} עבור {שירות}.').replaceAll('{שם}',a.name).replaceAll('{תאריך}',a.date).replaceAll('{שעה}',a.time).replaceAll('{שירות}',a.service);let phone=a.phone.replace(/\D/g,'');if(phone.startsWith('0'))phone='972'+phone.slice(1);window.open('https://wa.me/'+phone+'?text='+encodeURIComponent(msg),'_blank')}
 function showCustomerForm(){customerForm.style.display='block'}function hideCustomerForm(){customerForm.style.display='none'}
 function saveCustomer(){let name=cName.value.trim(),phone=cPhone.value.trim();if(!name){alert('נא להזין שם');return}state.customers.push({name,phone});cName.value='';cPhone.value='';hideCustomerForm();save()}
-function renderCustomers(){let q=(customerSearch.value||'').toLowerCase(),arr=state.customers.filter(c=>(c.name+c.phone).toLowerCase().includes(q));customersList.innerHTML=arr.length?'<table><tr><th>שם</th><th>טלפון</th><th>תורים</th></tr>'+arr.map(c=>`<tr><td>${esc(c.name)}</td><td>${esc(c.phone||'—')}</td><td>${state.appointments.filter(a=>a.phone&&a.phone===c.phone).length}</td></tr>`).join('')+'</table>':'<div class="empty">לא נמצאו לקוחות.</div>'}
-function addProduct(){let name=pName.value.trim(),qty=+pQty.value,min=+pMin.value;if(!name){alert('נא להזין שם מוצר');return}state.products.push({name,qty,min,unit:pUnit.value});pName.value='';save()}
-function adjustProduct(i,delta){state.products[i].qty=Math.max(0,state.products[i].qty+delta);save()}
-function renderProducts(){products.innerHTML=state.products.length?'<table><tr><th>מוצר</th><th>כמות</th><th>רף התראה</th><th>עדכון</th></tr>'+state.products.map((p,i)=>`<tr><td>${esc(p.name)}<br><span class="muted">${p.unit}</span></td><td><b>${p.qty}</b> ${p.qty<=p.min?'<span class="pill wait">מלאי נמוך</span>':''}</td><td>${p.min}</td><td><div class="actions"><button class="btn small" onclick="adjustProduct(${i},1)">+1</button><button class="btn small" onclick="adjustProduct(${i},-1)">−1</button></div></td></tr>`).join('')+'</table>':'<div class="empty">אין מוצרים.</div>'}
-function renderHome(){let todays=state.appointments.filter(a=>a.date===today&&a.status!=='בוטל');mToday.textContent=todays.length;mConfirmed.textContent=todays.filter(a=>a.status==='מאושר').length;mCustomers.textContent=state.customers.length;let low=state.products.filter(p=>p.qty<=p.min);mLow.textContent=low.length;upcoming.innerHTML=todays.length?todays.sort((a,b)=>a.time.localeCompare(b.time)).map(a=>`<div class="row"><div><b>${a.time}</b> · ${esc(a.name)}<div class="muted">${esc(a.service)}</div></div><span class="pill">${a.status}</span></div>`).join(''):'<div class="empty">אין תורים להיום.</div>';lowStock.innerHTML=low.length?low.map(p=>`<div class="row"><b>${esc(p.name)}</b><span class="pill wait">${p.qty} ${p.unit}</span></div>`).join(''):'<div class="empty">אין התראות מלאי.</div>'}
-
-function renderSetup(){
- const host=document.getElementById('openingHoursEditor');
- if(!host)return;
- host.innerHTML='<table><tr><th>יום</th><th>עובדים?</th><th>מתחילים</th><th>מסיימים</th></tr>'+
- state.openingHours.map((d,i)=>`<tr><td><b>${d.day}</b></td><td><input aria-label="יום פעיל" type="checkbox" id="dayOn${i}" ${d.enabled?'checked':''}></td><td><input type="time" id="dayStart${i}" value="${d.start}" ${d.enabled?'':'disabled'}></td><td><input type="time" id="dayEnd${i}" value="${d.end}" ${d.enabled?'':'disabled'}></td></tr>`).join('')+'</table>';
- state.openingHours.forEach((d,i)=>{
-  const c=document.getElementById('dayOn'+i),s=document.getElementById('dayStart'+i),e=document.getElementById('dayEnd'+i);
-  c.addEventListener('change',()=>{s.disabled=e.disabled=!c.checked});
- });
- renderServices();
- const sel=document.getElementById('aService');
- if(sel){const current=sel.value;sel.innerHTML=state.services.map(s=>`<option value="${esc(s.name)}">${esc(s.name)} (${s.duration} דק׳)</option>`).join('');if(state.services.some(s=>s.name===current))sel.value=current;}
-}
-function saveOpeningHours(){
- state.openingHours.forEach((d,i)=>{d.enabled=document.getElementById('dayOn'+i).checked;d.start=document.getElementById('dayStart'+i).value;d.end=document.getElementById('dayEnd'+i).value;});
- const invalid=state.openingHours.find(d=>d.enabled&&(!d.start||!d.end||d.start>=d.end));
- if(invalid){hoursMsg.textContent='בדוק את שעות ההתחלה והסיום ביום '+invalid.day;return;}
- localStorage.setItem(KEY,JSON.stringify(state));hoursMsg.textContent='שעות הפעילות נשמרו בדפדפן הזה.';
-}
-function renderServices(){
- const host=document.getElementById('servicesEditor');if(!host)return;
- host.innerHTML=state.services.length?'<table><tr><th>שירות</th><th>משך בדקות</th><th>פעולות</th></tr>'+state.services.map((s,i)=>`<tr><td><input id="srvName${i}" value="${esc(s.name)}"></td><td><input id="srvDur${i}" type="number" min="5" step="5" value="${s.duration}" style="width:90px"></td><td><div class="actions"><button class="btn small" onclick="updateService(${i})">שמירה</button><button class="btn small danger" onclick="removeService(${i})">הסרה</button></div></td></tr>`).join('')+'</table>':'<div class="empty">עדיין לא הוגדרו שירותים.</div>';
-}
-function addService(){
- const name=newServiceName.value.trim(),duration=Number(newServiceDuration.value);
- if(!name||!Number.isFinite(duration)||duration<5){alert('נא להזין שם שירות ומשך של 5 דקות לפחות');return;}
- if(state.services.some(s=>s.name===name)){alert('השירות כבר קיים');return;}
- state.services.push({name,duration});newServiceName.value='';renderSetup();localStorage.setItem(KEY,JSON.stringify(state));
-}
-function updateService(i){
- const name=document.getElementById('srvName'+i).value.trim(),duration=Number(document.getElementById('srvDur'+i).value);
- if(!name||!Number.isFinite(duration)||duration<5){alert('בדוק את שם השירות ואת משך הזמן');return;}
- state.services[i]={name,duration};renderSetup();localStorage.setItem(KEY,JSON.stringify(state));
-}
-function removeService(i){
- if(confirm('להסיר את השירות מהרשימה? תורים שכבר נקבעו לא יימחקו.')){state.services.splice(i,1);renderSetup();localStorage.setItem(KEY,JSON.stringify(state));}
-}
-
-function saveSettings(){alert('ההגדרות נשמרו בהדגמה בלבד.')}
-function resetDemo(){if(confirm('לאפס את כל נתוני ההדגמה?')){localStorage.removeItem(KEY);location.reload()}}
-function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function renderCustomers(){let q=(customerSearch.value||'').toLowerCase(),arr=state.customers.filter(c=>(c.name+c.phone).toLowerCase().includes(q));customersList.innerHTML=arr.length?'<div style="overflow:auto"><table><tr><th>שם</th><th>טלפון</th><th>מספר תורים</th></tr>'+arr.map(c=>`<tr><td>${esc(c.name)}</td><td>${esc(c.phone||'—')}</td><td>${state.appointments.filter(a=>a.phone&&a.phone===c.phone).length}</td></tr>`).join('')+'</table></div>':'<div class="empty">עדיין אין לקוחות. אפשר להוסיף לקוח או ליצור תור.</div>'}
+function addProduct(){let name=pName.value.trim(),qty=+pQty.value,min=+pMin.value;if(!name){alert('נא להזין שם מוצר');return}state.products.push({name,qty,min,unit:'יחידות'});pName.value='';save()}
+function adjustProduct(i,d){state.products[i].qty=Math.max(0,state.products[i].qty+d);save()}
+function renderProducts(){products.innerHTML=state.products.length?'<div style="overflow:auto"><table><tr><th>מוצר</th><th>כמות</th><th>רף התראה</th><th>עדכון</th></tr>'+state.products.map((p,i)=>`<tr><td><b>${esc(p.name)}</b><br><span class="muted">${esc(p.unit||'יחידות')}</span></td><td><b>${p.qty}</b> ${p.qty<=p.min?'<span class="pill wait">מלאי נמוך</span>':''}</td><td>${p.min}</td><td><div class="actions"><button class="btn small" onclick="adjustProduct(${i},1)">＋</button><button class="btn small" onclick="adjustProduct(${i},-1)">−</button></div></td></tr>`).join('')+'</table></div>':'<div class="empty">אין מוצרים במלאי.</div>'}
+function renderHome(){let todays=state.appointments.filter(a=>a.date===today&&a.status!=='בוטל');mToday.textContent=todays.length;mRevenue.textContent=money(todays.reduce((n,a)=>n+(Number(a.price)||0),0));mCustomers.textContent=state.customers.length;let low=state.products.filter(p=>p.qty<=p.min);mLow.textContent=low.length;upcoming.innerHTML=todays.length?todays.sort((a,b)=>a.time.localeCompare(b.time)).map(a=>`<div class="row"><div><b>${esc(a.time)} · ${esc(a.name)}</b><div class="muted">${esc(a.service)} · ${money(a.price)}</div></div><span class="pill">${esc(a.status)}</span></div>`).join(''):'<div class="empty">אין תורים להיום. אפשר לנצל את הזמן לעדכון המחירון.</div>';lowStock.innerHTML=low.length?low.map(p=>`<div class="row"><b>${esc(p.name)}</b><span class="pill wait">${p.qty} ${esc(p.unit||'יח׳')}</span></div>`).join(''):'<div class="row"><span class="muted">אין התראות מלאי כרגע</span><span class="pill">תקין</span></div>';serviceCount.textContent=state.services.length;priceStatus.textContent=state.services.length&&state.services.every(s=>Number(s.price)>0)?'הוגדר':'דורש עדכון';welcomeTitle.textContent=state.shopName?`ברוכים הבאים ל־${state.shopName}`:'הגיע הזמן ליום עבודה מסודר'}
+function renderSetup(){let host=document.getElementById('openingHoursEditor');if(!host)return;host.innerHTML='<div style="overflow:auto"><table><tr><th>יום</th><th>פעיל</th><th>פתיחה</th><th>סגירה</th></tr>'+state.openingHours.map((d,i)=>`<tr><td><b>${d.day}</b></td><td><input type="checkbox" id="dayOn${i}" ${d.enabled?'checked':''} style="width:auto"></td><td><input type="time" id="dayStart${i}" value="${d.start}" ${d.enabled?'':'disabled'}></td><td><input type="time" id="dayEnd${i}" value="${d.end}" ${d.enabled?'':'disabled'}></td></tr>`).join('')+'</table></div>';state.openingHours.forEach((d,i)=>{let c=document.getElementById('dayOn'+i),s=document.getElementById('dayStart'+i),e=document.getElementById('dayEnd'+i);c.onchange=()=>{s.disabled=e.disabled=!c.checked}});
+shopName.value=state.shopName||'';reminderTemplate.value=state.reminderTemplate||'';renderServices();let sel=aService;let cur=sel.value;sel.innerHTML=state.services.map(s=>`<option value="${esc(s.name)}">${esc(s.name)} · ${money(s.price)}</option>`).join('');if(state.services.some(s=>s.name===cur))sel.value=cur;else if(state.services.length)sel.selectedIndex=0;updateAppointmentPrice()}
+function saveOpeningHours(){state.openingHours.forEach((d,i)=>{d.enabled=document.getElementById('dayOn'+i).checked;d.start=document.getElementById('dayStart'+i).value;d.end=document.getElementById('dayEnd'+i).value});let bad=state.openingHours.find(d=>d.enabled&&(!d.start||!d.end||d.start>=d.end));if(bad){hoursMsg.textContent='בדקו את שעות הפעילות ביום '+bad.day;return}hoursMsg.textContent='השעות נשמרו במכשיר הזה.';save()}
+function renderServices(){servicesEditor.innerHTML=state.services.length?state.services.map((s,i)=>`<div class="service-card"><div style="flex:1"><b>${esc(s.name)}</b><div class="muted">${s.duration} דקות · <span class="price">${money(s.price)}</span></div></div><div class="actions"><button class="btn small" onclick="editService(${i})">עריכה</button><button class="btn small danger" onclick="removeService(${i})">הסרה</button></div></div>`).join(''):'<div class="empty">עדיין לא הוגדרו שירותים.</div>'}
+function addService(){let name=newServiceName.value.trim(),duration=Number(newServiceDuration.value),price=Number(newServicePrice.value);if(!name||duration<5||!Number.isFinite(price)||price<0){alert('מלאו שם שירות, משך ומחיר תקינים');return}if(state.services.some(s=>s.name===name)){alert('השירות כבר קיים');return}state.services.push({name,duration,price});newServiceName.value='';newServicePrice.value='';renderAll()}
+function editService(i){let s=state.services[i],name=prompt('שם השירות',s.name);if(name===null)return;let duration=Number(prompt('משך בדקות',s.duration)),price=Number(prompt('מחיר בש״ח',s.price));if(!name.trim()||duration<5||price<0||!Number.isFinite(price)){alert('הערכים אינם תקינים');return}state.services[i]={name:name.trim(),duration,price};save()}
+function removeService(i){if(confirm('להסיר את השירות מהמחירון? תורים קיימים יישארו.')){state.services.splice(i,1);save()}}
+function saveShop(){state.shopName=shopName.value.trim()||'המספרה שלי';save()}
+function saveReminder(){state.reminderTemplate=reminderTemplate.value;save();alert('נוסח התזכורת נשמר במכשיר הזה.')}
+function resetDemo(){if(confirm('לאפס את נתוני הפיילוט במכשיר הזה?')){localStorage.removeItem(KEY);localStorage.removeItem(OLD);location.reload()}}
 function renderAll(){renderHome();renderAppointments();renderCustomers();renderProducts();renderSetup()}
 aDate.value=today;filterDate.value=today;renderAll();
 </script></body></html>
